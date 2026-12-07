@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практическая работа по JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <p class="eyebrow">Практическая работа № 5</p>
+      <h1>Основы JavaScript</h1>
+      <p>Работа с DOM, событиями, функциями и динамическими элементами страницы</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel" aria-labelledby="counter-title">
+      <div class="section-heading">
+        <span class="number">01</span>
+        <div>
+          <h2 id="counter-title">Счётчик кликов</h2>
+          <p>Каждое нажатие увеличивает значение счётчика на единицу.</p>
+        </div>
+      </div>
+      <div class="counter">
+        <output id="click-count" aria-live="polite">0</output>
+        <div class="actions">
+          <button id="click-button" type="button">Нажми меня</button>
+          <button id="reset-counter" class="button-secondary" type="button">Сбросить</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="filter-title">
+      <div class="section-heading">
+        <span class="number">02</span>
+        <div>
+          <h2 id="filter-title">Фильтрация списка фруктов</h2>
+          <p>Введите название полностью или частично. Поиск не зависит от регистра.</p>
+        </div>
+      </div>
+      <label for="filter">Поиск фруктов</label>
+      <input id="filter" type="search" placeholder="Например, яблоко">
+      <ul id="fruit-list" class="fruit-list">
+        <li>Яблоко</li>
+        <li>Банан</li>
+        <li>Апельсин</li>
+        <li>Груша</li>
+      </ul>
+      <p id="filter-empty" class="muted" hidden>Совпадений не найдено.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="products-title">
+      <div class="section-heading">
+        <span class="number">03</span>
+        <div>
+          <h2 id="products-title">Динамические карточки товаров</h2>
+          <p>Карточки создаются JavaScript-функцией createProductCard().</p>
+        </div>
+      </div>
+      <div id="products" class="products-grid"></div>
+      <p id="purchase-message" class="notice" aria-live="polite"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="todo-title">
+      <div class="section-heading">
+        <span class="number">04</span>
+        <div>
+          <h2 id="todo-title">Список задач</h2>
+          <p>Добавляйте задачи и удаляйте их. Удаление реализовано через делегирование событий.</p>
+        </div>
+      </div>
+      <form id="todo-form" class="todo-form">
+        <label class="visually-hidden" for="task-input">Новая задача</label>
+        <input id="task-input" type="text" placeholder="Введите новую задачу" maxlength="120" required>
+        <button type="submit">Добавить</button>
+      </form>
+      <ul id="todo-list" class="todo-list"></ul>
+      <p id="todo-empty" class="muted">Пока задач нет. Добавьте первую!</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Практическая работа по JavaScript · HTML, CSS и JavaScript</div>
+  </footer>
+</body>
+</html>
